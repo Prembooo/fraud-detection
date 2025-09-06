@@ -1,0 +1,16 @@
+# envs & caches
+venv/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
+
+# data & artifacts
+data/
+models/
+*.pkl
+*.joblib
+*.csv
+*.parquet
+
+# os/editor junk
+.DS_Store
